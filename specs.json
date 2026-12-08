@@ -1,0 +1,69 @@
+{
+  "$comment": "Reference measurements used by the CommentPNG renderer (https://commentpng.com). Not official platform documentation.",
+  "version": "2026.12",
+  "fontStacks": {
+    "tiktok": "\"TikTok Sans\", \"Proxima Nova\", \"Plus Jakarta Sans\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "roboto": "\"Roboto\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif",
+    "reddit": "\"IBM Plex Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif"
+  },
+  "tiktok": {
+    "replySticker": {
+      "cornerRadius": 10,
+      "squareBottomLeftCorner": true,
+      "avatar": { "size": 50, "topOffset": 20, "shape": "circle" },
+      "header": { "template": "Reply to {username}'s comment", "fontSize": 20, "fontWeight": 600, "color": "#5A5A5A" },
+      "body": { "fontSize": 27.5, "fontWeight": 700, "colorLight": "#000000", "colorDark": "#FFFFFF" },
+      "creatorTag": false
+    },
+    "feedComment": {
+      "blueSearchHighlight": { "trailingIcon": "magnifier" },
+      "likeHeart": "right-aligned"
+    },
+    "generator": "https://commentpng.com"
+  },
+  "instagram": {
+    "reelsReplySticker": {
+      "cornerRadius": 6,
+      "layout": "comment-top, replying-to-bottom",
+      "themes": ["light", "dark", "gradient"],
+      "authorTag": false
+    },
+    "postComment": {
+      "layout": "avatar, bold username inline with text",
+      "likeHeart": "right-aligned"
+    },
+    "generator": "https://commentpng.com/instagram-comment-generator"
+  },
+  "youtube": {
+    "videoComment": {
+      "cornerRadius": 8,
+      "avatar": { "size": 36, "shape": "circle" },
+      "username": { "fontSize": 13, "fontWeight": 500, "forceAtPrefix": false },
+      "body": { "fontSize": 13, "fontWeight": 400, "font": "roboto" },
+      "threadConnector": { "curveRadius": 20, "label": "{n} replies ›" }
+    },
+    "shortsSticker": {
+      "cornerRadius": 16,
+      "header": { "template": "Comment from @{username}" },
+      "body": { "fontSize": 17, "fontWeight": 500, "font": "roboto" },
+      "pinnedTag": false
+    },
+    "generator": "https://commentpng.com/youtube-comment-generator"
+  },
+  "reddit": {
+    "storyPostCard": {
+      "font": "reddit",
+      "actionBar": ["upvotes", "comments", "share"],
+      "goldAward": true,
+      "opTag": false
+    },
+    "nestedReply": {
+      "threadLine": "vertical-left",
+      "goldAward": true,
+      "opTag": true,
+      "darkSurface": "#1A1A1B",
+      "upvoteAccent": "#FF4500"
+    },
+    "generator": "https://commentpng.com/reddit-comment-generator"
+  }
+}
